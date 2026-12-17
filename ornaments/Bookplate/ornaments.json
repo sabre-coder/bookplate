@@ -1,0 +1,23 @@
+{
+  "The night desk.png": {
+    "tap": "zoom",
+    "info": "A reading lamp and a twig resting on a stack of books."
+  },
+  "Herbarium.png": {
+    "tap": "zoom",
+    "info": "Leafy branches growing from an open book."
+  },
+  "Moon lake.png": {
+    "tap": "zoom",
+    "info": "Pines frame a lake and a ridge in moonlight."
+  },
+  "My print.png": {
+    "tap": "zoom"
+  },
+  "This month.png": {
+    "tap": "zoom"
+  },
+  "My reading year.png": {
+    "tap": "zoom"
+  }
+}

@@ -2,6 +2,8 @@
 
 **[Make a year-end reading recap](#year-on-the-shelf)** with monthly counts or a local Goodreads CSV.
 
+**[Get three free ornaments for KOReader Bookshelf](ornaments/)** to display on a shelf of spines. Tap a print to enlarge it or add a month from the calendar maker.
+
 Make a print for a sleeping e-reader. Choose the desk lamp, herbarium or moon lake. Print just the illustration or add a calendar for any month from 2000 to 2099. Calendar images stay on the selected month until you replace the file.
 
 [**Make a free calendar**](https://sabre-coder.github.io/ink-calendar/) · [**Get the offline editor**](https://github.com/sabre-coder/bookplate/releases/download/v1.1.0-beta.1/Bookplate.html) · [Reader setup](#reader-setup) · [Free KOReader plugin](https://github.com/sabre-coder/bookplate.koplugin) · [Terms](LICENSE.md)
@@ -42,6 +44,8 @@ The optional offline inscription uses the existing Bookplate personal licence. T
 Save `Year-on-the-Shelf.html` and `SHELF-SHA256SUMS` together. On macOS, run `shasum -a 256 -c SHELF-SHA256SUMS`. On Linux, use `sha256sum -c SHELF-SHA256SUMS`. The [tests](test_shelf.cjs) exercise the bundled JavaScript directly with Node.js 22. Run `node --test test_shelf.cjs` in a trusted checkout. The editor was tested in Chrome on macOS using fictional data. Physical e-readers remain untested.
 
 ## Reader setup
+
+**[Bookshelf ornaments](ornaments/)** use a folder of images. Copy the folder into Bookshelf's ornaments directory and choose the prints in Spines view. The [optional sleep screen picker](https://github.com/sabre-coder/bookplate.koplugin) is separate. Use either one on its own.
 
 | Reader or software | Preset | File |
 | --- | --- | --- |

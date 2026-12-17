@@ -1,0 +1,28 @@
+Bookplate · three prints for the Bookshelf plugin for KOReader
+
+The night desk · Herbarium · Moon lake
+
+Keep this Bookplate folder together. For a new installation copy it into
+koreader/settings/bookshelf/ornaments/ so it sits one folder below ornaments.
+If a Bookplate folder is already there, save a backup before making changes.
+In Bookshelf, choose a shelf with Spines, open Theme > Ornaments and select
+the prints in the Bookplate tab. Tap a placed print to enlarge it.
+
+You can also add a trusted PNG of your own to this folder. For one-tap
+enlargement use one of these filenames, including spaces and capitalisation.
+
+  My print.png
+  This month.png
+  My reading year.png
+
+Each file shows the picture you copied. A calendar stays on its original
+month until you replace the file. Save your personal files elsewhere before
+removing this folder.
+
+Instructions and terms
+https://github.com/sabre-coder/bookplate/tree/main/ornaments
+
+Copyright (c) 2026 sabre-coder. These three prints are free for personal use
+on your own devices. Keep the artwork for yourself. No resale, redistribution,
+commercial printing or inclusion in product bundles. You retain your own
+images. This is independent artwork for Bookshelf. It contains no plugin code.
