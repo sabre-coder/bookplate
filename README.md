@@ -4,7 +4,7 @@
 
 Make a print for a sleeping e-reader. Choose the desk lamp, herbarium or moon lake. Print just the illustration or add a calendar for any month from 2000 to 2099. Calendar images stay on the selected month until you replace the file.
 
-[**Make a free calendar**](https://sabre-coder.github.io/ink-calendar/) · [**Get the offline editor**](https://github.com/sabre-coder/bookplate/releases/download/v1.1.0-beta.1/Bookplate.html) · [Reader setup](#reader-setup) · [Terms](LICENSE.md)
+[**Make a free calendar**](https://sabre-coder.github.io/ink-calendar/) · [**Get the offline editor**](https://github.com/sabre-coder/bookplate/releases/download/v1.1.0-beta.1/Bookplate.html) · [Reader setup](#reader-setup) · [Free KOReader plugin](https://github.com/sabre-coder/bookplate.koplugin) · [Terms](LICENSE.md)
 
 <p><img src="august.png" alt="Moon lake, August 2026 calendar with weeks starting on Monday" width="260"> <img src="february.png" alt="Herbarium on black, February 2028 with weeks starting on Sunday" width="260"></p>
 
@@ -52,6 +52,8 @@ Save `Year-on-the-Shelf.html` and `SHELF-SHA256SUMS` together. On macOS, run `sh
 **[CrossPoint 2.1.0](https://github.com/crosspoint-reader/crosspoint-reader/blob/2.1.0/USER_GUIDE.md#custom-images)** · Back up any existing `sleep.bmp` on your SD card. For a fixed image, copy the selected BMP as `sleep.bmp` to the card root and choose **Custom** in your sleep settings. The root file takes priority over images in `.sleep`. To rotate several illustrations, keep them in that folder without a root `sleep.bmp`. Keep only one month active for a calendar.
 
 **[KOReader](https://github.com/koreader/koreader/blob/master/frontend/ui/screensaver.lua)** · Copy a PNG into its own folder on the reader and use that folder for random sleep images. With only one file it will show the same print each time. Check the crop and sleep message settings. Custom PNG dimensions are 480 to 3000 pixels per side. Height can range from the width to twice the width.
+
+**[Bookplate for KOReader](https://github.com/sabre-coder/bookplate.koplugin#install-and-try-a-print)** is a separate free plugin. Preview the three prints or long-press a PNG you copied to your reader, try it as the sleep screen and restore your previous choice. Use **Restore or review backup** before removing the plugin. The picker was tested with simulated reader controls.
 
 This preview exports ordinary images. No reader plugin or firmware change is part of the download. Browser and format tests have passed. Actual reader hardware is untested, including stock firmware and other models.
 
