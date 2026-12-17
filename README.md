@@ -1,4 +1,6 @@
-# Bookplate · sleep screens and calendars
+# Bookplate · e-reader sleep screens, calendars and reading recaps
+
+**[Make a year-end reading recap](#year-on-the-shelf)** with monthly counts or a local Goodreads CSV.
 
 Make a print for a sleeping e-reader. Choose the desk lamp, herbarium or moon lake. Print just the illustration or add a calendar for any month from 2000 to 2099. Calendar images stay on the selected month until you replace the file.
 
@@ -12,7 +14,34 @@ Make a print for a sleeping e-reader. Choose the desk lamp, herbarium or moon la
 2. Choose the size in pixels and light or dark ink. For a calendar, select your month, year and week start. Check the preview. Fonts and available characters depend on your device.
 3. Save a free image first. Check your device's margins, image orientation and sleep overlays with it. Copy only the finished image to your reader.
 
-### Reader setup
+### Year on the Shelf
+
+[**Open the reading recap**](https://sabre-coder.github.io/reading-shelf/) · [**Download the offline edition**](https://github.com/sabre-coder/bookplate/releases/download/shelf-v1.0.0/Year-on-the-Shelf.html) · [Release and checksums](https://github.com/sabre-coder/bookplate/releases/tag/shelf-v1.0.0)
+
+<p><img src="reading-year.png" alt="Illustrated 2026 example. 49 books in 11 months, with a peak of 12 in July." width="380"></p>
+
+Enter the number of books you finished each month. The first edited count clears the other example counts. Pick your year, colour and output size. Each compartment holds up to ten illustrated spines. The label gives the exact total. **View text version** provides a description for sharing.
+
+You can save uninscribed prints for free and share your finished recap for noncommercial personal use. Choose the 4 to 5 PNG for a social post, a taller PNG for a reader or a monochrome BMP for Xteink X4 or X3 with CrossPoint. No scan of a device, book cover or reading account is needed.
+
+### Count dates from Goodreads
+
+The downloadable edition adds a free, local CSV importer. Use **Import a Goodreads CSV** with the [library export](https://www.goodreads.com/review/import) from the desktop site. Review the counts, choose the year and apply it. Correct any missing reads by hand. Keep the original file private. There is no upload, account connection or analytics.
+
+- The input is a UTF-8 comma-separated file up to 8 MiB and 100,000 rows. Only `Date Read` is required. The accepted date forms are YYYY/MM/DD and YYYY-MM-DD, from 1900 to 2099.
+- When `Exclusive Shelf` is present the import counts only rows marked `read`. If `Book Id` is provided, a duplicate ID and finish date pair counts once.
+- Blank and invalid dates are reported separately. `Date Added` is never treated as a finish. If `Read Count` exceeds one, the row still supplies only one dated finish. Rereads can be missing from the export. These counts can differ from an annual reading challenge.
+- Titles, private notes and reviews are left off the print. Closing the file clears the working copy. Use **Forget import** to clear the file summary while keeping numbers you applied.
+
+### Personal inscription
+
+The optional offline inscription uses the existing Bookplate personal licence. The price is **3,000 satoshis or 0.001 native ETH** once, plus any network fees. The editor previews the inscription for free. If you already hold a Bookplate licence, use it without paying again. See [terms](LICENSE.md). Review your inscription for personal details before sharing.
+
+### Verify the recap
+
+Save `Year-on-the-Shelf.html` and `SHELF-SHA256SUMS` together. On macOS, run `shasum -a 256 -c SHELF-SHA256SUMS`. On Linux, use `sha256sum -c SHELF-SHA256SUMS`. The [tests](test_shelf.cjs) exercise the bundled JavaScript directly with Node.js 22. Run `node --test test_shelf.cjs` in a trusted checkout. The editor was tested in Chrome on macOS using fictional data. Physical e-readers remain untested.
+
+## Reader setup
 
 | Reader or software | Preset | File |
 | --- | --- | --- |
@@ -48,4 +77,4 @@ The [calendar test](test_calendar.py) reads the embedded JavaScript from this ch
 
 [Report an issue](https://github.com/sabre-coder/bookplate/issues) with the browser, preset and what happened. Please omit names and payment details. For the matching free ZenOS icon pack, see [Lamp & Leaf](https://github.com/sabre-coder/lamp-and-leaf).
 
-Independent, AI-assisted project by sabre-coder. No affiliation with Xteink, CrossPoint or KOReader.
+Independent, AI-assisted project by sabre-coder. No affiliation with Goodreads, Xteink, CrossPoint or KOReader.
