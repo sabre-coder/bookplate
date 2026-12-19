@@ -12,9 +12,9 @@ Make a print for a sleeping e-reader. Choose the desk lamp, herbarium or moon la
 
 ### How to use it
 
-1. Try the free calendar above, or download `Bookplate.html` and open it in a modern browser with JavaScript enabled. Only the standalone file has fields for a name and a short inscription. The file works offline.
+1. [Preview an inscription](https://sabre-coder.github.io/ink-calendar/#lettering) or try the sample. The web preview keeps the text in your tab. Its free downloads omit custom text. To keep your inscription, download `Bookplate.html`, open the file in a browser and enter your text again. The file works offline.
 2. Choose the size in pixels and light or dark ink. For a calendar, select your month, year and week start. Check the preview. Fonts and available characters depend on your device.
-3. Save a free image first. Check your device's margins, image orientation and sleep overlays with it. Copy only the finished image to your reader.
+3. Save a free image first. Check the margins, image orientation and sleep messages. [Read the licence](#what-is-free) before saving a personalised image. Copy only the finished image to your reader.
 
 ### Year on the Shelf
 
